@@ -1,16 +1,15 @@
-## Hi there 👋
+## 👋 About Me
 
-<!--
-**AntonyJos-coder/AntonyJos-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering graduate passionate about building practical software applications and exploring web development, app development, and data analytics.
 
-Here are some ideas to get you started:
+### 🚀 Currently Working On
+Building full-stack web applications and exploring app development and data analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+C • Python • Java • SQL • HTML • JavaScript • MongoDB • Spring Boot • Flutter
+
+### 📫 Connect With Me
+
+- 💼 [LinkedIn](YOUR_LINKEDIN_URL)
+- 🌐 [Portfolio](YOUR_PORTFOLIO_URL)
+- 📧 [Email](antonyjos3690@gmail.com)
